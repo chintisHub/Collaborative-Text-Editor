@@ -277,7 +277,7 @@ vercel --prod
 
 ## License
 
-MIT
+Sai Niranjan Nallam
 
 ## Contributing
 
